@@ -9,8 +9,8 @@
 
 ## In short
 The premise of Neoblog is to provide a blogging platform where the user will be rewarded for the content provided.  
-The user will be able to post both free and paid (monetised) content. Consumers will be able to send payments to unlock paid content.  
-A consumer will also be able to reward the user with a little extra when liking a post.
+The user will be able to post both free and paid (monetised) content.  
+Consumers will be able to send payments to unlock paid content. A consumer will also be able to reward the user with a little extra when liking a post.
 
 ## Reward structure
 The consumers of the content will provide the user with rewards. These rewards will come in the form of payments on the Neo blockchain (in GAS, but ideally a token of our own).  
