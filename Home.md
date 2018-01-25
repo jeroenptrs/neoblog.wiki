@@ -4,8 +4,8 @@ Right now, we are busy writing our functionality overview. You can view the proc
 
 ***
 
-## Functionality
 <table>
+<tr><td><b>Functionality</b></td></tr>
 <tr><td>
 <a href="https://github.com/be-neo/neoblog/wiki/Functionality-overview">Functionality overview</a>
 </td></tr>
