@@ -13,6 +13,7 @@ As previously stated, the smart contract will determine whether a post is eligib
 
 To make sure this ratio is entirely out of hands of the user, the calculation of this ratio should have several failsafes:
 - Posts under a certain character limit should not be taken into account when calculating
+- It should be possible to choose for 100% free content or a randomness of monetisation
 - There should be a certain level of randomness to the enabling of monetisation
 - Validation at creation should discourage unmotivated content, the user will not know whether the content is monetised or not
 - To provide counterbalance to the points above, it appears logical that the ratio should be (significantly) in favour of paid content
